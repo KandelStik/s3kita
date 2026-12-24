@@ -21,6 +21,10 @@ export const config = {
   port: Number(process.env.PORT || 3001),
   databaseUrl:
     process.env.DATABASE_URL || 'postgres://s3kita:s3kita@localhost:5432/s3kita',
+  corsOrigins: (process.env.CORS_ORIGINS || '')
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean),
   jwtSecret,
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '12h',
   // RT/RW tempat aplikasi dipakai (dipakai untuk membuat PIN warga).

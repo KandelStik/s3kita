@@ -1,5 +1,6 @@
 // Klien untuk server API S3KITA (PostgreSQL).
 const TOKEN_KEY = 's3tok';
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
 
 export const getToken = () => {
   try {
@@ -35,7 +36,7 @@ async function request(method, path, body) {
   let response;
 
   try {
-    response = await fetch('/api' + path, {
+    response = await fetch(API_BASE_URL + '/api' + path, {
       method,
       headers: {
         ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),

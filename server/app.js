@@ -60,6 +60,22 @@ export function createApp() {
   app.disable('x-powered-by');
   app.use(helmet({ contentSecurityPolicy: false }));
   app.use(express.json({ limit: '10mb' }));
+  app.use('/api', (req, res, next) => {
+    const origin = req.get('Origin');
+
+    if (origin && config.corsOrigins.includes(origin)) {
+      res.setHeader('Access-Control-Allow-Origin', origin);
+      res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+      res.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type');
+      res.vary('Origin');
+    }
+
+    if (req.method === 'OPTIONS') {
+      return res.sendStatus(origin && config.corsOrigins.includes(origin) ? 204 : 403);
+    }
+
+    next();
+  });
 
   app.get('/api/health', async (req, res, next) => {
     try {
