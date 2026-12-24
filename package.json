@@ -1,0 +1,39 @@
+{
+  "name": "s3kita",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\"",
+    "server": "node server/index.js",
+    "db:migrate": "node server/db/migrate.js",
+    "db:seed": "node server/db/seed.js",
+    "dev:all": "concurrently -n api,web -c cyan,green \"node --watch server/index.js\" \"vite\"",
+    "start": "node server/index.js --production"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.5.31",
+    "pg": "^8.23.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.7.1",
+    "concurrently": "^10.1.0",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.4.6"
+  },
+  "private": true,
+  "type": "module"
+}

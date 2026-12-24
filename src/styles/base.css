@@ -1,0 +1,106 @@
+/* Font, elemen dasar, dan bingkai aplikasi */
+html,
+body,
+button,
+input,
+select,
+textarea,
+a,
+span,
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+li,
+label {
+  font-family:
+    'Atkinson Hyperlegible Next',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+}
+
+body {
+  background: #e8ebe9;
+  font-size: 0.9375rem;
+  line-height: 1.45rem;
+  font-weight: 400;
+  letter-spacing: 0.006em;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-synthesis: none;
+}
+
+::placeholder {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+button {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+input,
+select,
+textarea {
+  font-size: 1rem;
+  line-height: 1.4rem;
+  letter-spacing: 0.006em;
+}
+
+h1 {
+  font-size: 1.5rem !important;
+  line-height: 1.9rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.005em;
+}
+
+h2 {
+  font-size: 1.125rem !important;
+  line-height: 1.5rem !important;
+  font-weight: 600 !important;
+}
+
+h3,
+h4 {
+  font-size: 1rem !important;
+  line-height: 1.4rem !important;
+  font-weight: 600 !important;
+}
+
+html[data-fs='Sangat Besar'] body {
+  letter-spacing: 0.012em;
+}
+
+html[data-fs='Besar'] h1,
+html[data-fs='Sangat Besar'] h1 {
+  font-weight: 600 !important;
+}
+
+html[data-fs='Sangat Besar'] button {
+  font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  overflow-wrap: break-word;
+}
+
+#root {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f6f7f6;
+  position: relative;
+  box-shadow: 0 0 30px #0002;
+}

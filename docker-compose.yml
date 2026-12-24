@@ -1,0 +1,14 @@
+# PostgreSQL 19 untuk pengembangan: `docker compose up -d`
+services:
+  db:
+    image: postgres:19
+    environment:
+      POSTGRES_USER: s3kita
+      POSTGRES_PASSWORD: s3kita
+      POSTGRES_DB: s3kita
+    ports:
+      - '55432:5432'
+    volumes:
+      - s3kita_pg19:/var/lib/postgresql/data
+volumes:
+  s3kita_pg19:

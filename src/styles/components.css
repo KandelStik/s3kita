@@ -1,0 +1,86 @@
+/* Class buatan sendiri (pill, meta, checkbox, dll.) */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.meta {
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
+.text-sm {
+  font-size: 0.875rem !important;
+  line-height: 1.3rem !important;
+}
+
+.text-xs {
+  font-size: 0.75rem !important;
+  line-height: 1.1rem !important;
+}
+
+.lt {
+  font-size: 0.6875rem !important;
+  line-height: 1rem !important;
+  font-weight: 600 !important;
+}
+
+.tb {
+  font-size: min(0.875rem, 4.1vw, 17px) !important;
+  line-height: 1.4 !important;
+  font-weight: 700 !important;
+}
+
+.fsseg button {
+  font-size: 14px !important;
+  line-height: 20px !important;
+  min-height: 44px;
+  padding: 0 4px;
+  letter-spacing: 0.005em;
+}
+
+.nl {
+  font-size: 11px;
+  line-height: 14px;
+}
+
+html[data-fs='Besar'] .nl {
+  font-size: 12px;
+}
+
+html[data-fs='Sangat Besar'] .nl {
+  font-size: 12.5px;
+}
+
+html[data-fs='Sangat Besar'] .g2 {
+  grid-template-columns: 1fr !important;
+}
+
+.cb {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  box-sizing: border-box;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #d1d5db;
+  border-radius: 0.4rem;
+  background: #fff;
+  cursor: pointer;
+}
+
+.cb:checked {
+  border-color: #0e5a4c;
+  background: #0e5a4c
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")
+    center/80% no-repeat;
+}
