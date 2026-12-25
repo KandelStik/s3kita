@@ -124,13 +124,6 @@ export function LoginScreen({ app }) {
               onChange={(e) => setFirstInput(e.target.value)}
               placeholder="Masukkan PIN"
             />
-            <p className="text-xs bg-amber-50 rounded-lg p-2 mb-3">
-              {'Testing: PIN '}
-              <b>05030012S</b>
-              {
-                ' (Bu Sari - RT 05 / RW 03). Format: RT + RW + No. rumah (4 karakter) + huruf pertama nama.'
-              }
-            </p>
             <p className="text-xs text-gray-500 mb-4">
               {'Lupa PIN? '}
               {renderContactLink(
